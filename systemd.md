@@ -19,7 +19,7 @@ And `/home/user/.{service}.passwords
 
     KEY=VALUE
 
-## systemd commands
+## systemd Commands
 
     # Reload the configuration
     user@host:~$ sudo systemctl daemon-reload
