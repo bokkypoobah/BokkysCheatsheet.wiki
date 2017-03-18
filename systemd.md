@@ -6,12 +6,17 @@
 
     [Service]
     Type=simple
-    User=beef
+    User={user}
+    Environment={KEY}={VALUE}
+    EnvironmentFile=/home/user/.{service}.passwords
     Restart=always
     ExecStart=/usr/bin/geth --rpc
 
     [Install]
     WantedBy=default.target
+
+And `/home/user/.{service}.passwords
+    KEY=VALUE
 
 ## systemd commands
 
