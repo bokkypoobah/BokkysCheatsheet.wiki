@@ -15,7 +15,7 @@
     [Install]
     WantedBy=default.target
 
-And `/home/user/.{service}.passwords
+And `/home/user/.{service}.passwords`
 
     KEY=VALUE
 
