@@ -1,6 +1,6 @@
 ## Go Ethereum As A Service
 
-    user@host:~$ more /etc/systemd/system/geth.service 
+    $ more /etc/systemd/system/geth.service 
     [Unit]
     Description=Geth
 
@@ -22,15 +22,15 @@ And `/home/user/.{service}.passwords
 ## systemd Commands
 
     # Reload the configuration
-    user@host:~$ sudo systemctl daemon-reload
+    $ sudo systemctl daemon-reload
 
     # Start / stop / restart
-    user@host:~$ sudo systemctl start {service}
-    user@host:~$ sudo systemctl stop {service}
-    user@host:~$ sudo systemctl restart {service}
+    $ sudo systemctl start {service}
+    $ sudo systemctl stop {service}
+    $ sudo systemctl restart {service}
 
     # View the logs
-    user@host:~$ sudo journalctl -u {service}
+    $ sudo journalctl -u {service}
 
     # Tail the logs
-    user@host:~$ sudo journalctl -f -u {service}
+    $ sudo journalctl -f -u {service}
