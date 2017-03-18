@@ -1,6 +1,7 @@
 ## JavaScript
 
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+* [bignumber.js](https://github.com/MikeMcl/bignumber.js/)
 
 ## Bootstrap
 
