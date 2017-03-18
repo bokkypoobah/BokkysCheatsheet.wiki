@@ -19,6 +19,7 @@
 
 * [plotly.js](https://plot.ly/javascript/)
 * [Dimensional Charting Javascript Library](https://dc-js.github.io/dc.js/)
+* [TechanJS](http://techanjs.org/)
 
 ## Other
 
