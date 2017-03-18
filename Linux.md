@@ -1,4 +1,4 @@
-## dystemd
+## systemd
 ### Go Ethereum As A Service
 
     $ more /etc/systemd/system/geth.service 
