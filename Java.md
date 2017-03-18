@@ -8,4 +8,4 @@
 ## Templating Engine
 
 * [Thymeleaf](http://www.thymeleaf.org/)
-** [Standard dialects](http://www.thymeleaf.org/doc/articles/standarddialect5minutes.html)
+  * [Standard dialects](http://www.thymeleaf.org/doc/articles/standarddialect5minutes.html)
