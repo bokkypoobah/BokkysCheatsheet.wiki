@@ -1,3 +1,7 @@
+## JavaScript
+
+* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+
 ## Bootstrap
 
 * [Examples](http://getbootstrap.com/getting-started/#examples)
@@ -5,4 +9,17 @@
 
 ## w2ui
 
-* [Demos](http://w2ui.com/web/demo) and [more|http://w2ui.com/web/demos/#!combo/combo-1]
+* [Demos](http://w2ui.com/web/demo) and [more](http://w2ui.com/web/demos/#!combo/combo-1)
+
+## HTML5
+
+* [Local Storage](https://www.w3schools.com/html/html5_webstorage.asp)
+
+## Charts
+
+* [plotly.js](https://plot.ly/javascript/)
+
+## Other
+
+* [highlight.js](http://highlightjs.readthedocs.io/en/latest/line-numbers.html)
+* [SyntaxHighlighter](http://alexgorbatchev.com/SyntaxHighlighter/download/)
