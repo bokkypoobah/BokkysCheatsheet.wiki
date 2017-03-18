@@ -1,4 +1,5 @@
-## Go Ethereum As A Service
+## dystemd
+### Go Ethereum As A Service
 
     $ more /etc/systemd/system/geth.service 
     [Unit]
@@ -19,7 +20,7 @@ And `/home/user/.{service}.passwords`
 
     KEY=VALUE
 
-## systemd Commands
+### systemd Commands
 
     # Reload the configuration
     $ sudo systemctl daemon-reload
