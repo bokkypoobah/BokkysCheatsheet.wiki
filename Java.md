@@ -2,8 +2,8 @@
 
 * Access Environment Variables From Java Class
 
-    @Value("${env.var}") 
-    private String envVar;
+      @Value("${env.var}") 
+      private String envVar;
 
 * [External Configuration](http://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html)
 * [Configure a Spring Boot Web Application](http://www.baeldung.com/spring-boot-application-configuration)
