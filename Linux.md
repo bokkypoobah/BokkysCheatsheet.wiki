@@ -8,8 +8,8 @@
     [Service]
     Type=simple
     User={user}
-    Environment={KEY}={VALUE}
-    EnvironmentFile=/home/user/.{service}.passwords
+    # Environment={KEY}={VALUE}
+    # EnvironmentFile=/home/user/.{service}.passwords
     Restart=always
     ExecStart=/usr/bin/geth --rpc
 
