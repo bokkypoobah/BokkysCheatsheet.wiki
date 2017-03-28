@@ -1,5 +1,6 @@
-## Smart Contract Security
+## Smart Contract Security And Best Practices
 
 * [Ethereum Contract Security Techniques and Tips](https://github.com/ConsenSys/smart-contract-best-practices)
 * [Call Depth Stack Attack](http://ethereum.stackexchange.com/questions/10976/questions-about-simpleauction-contract-example)
 * [Recursive Call Vulnerability](http://ethereum.stackexchange.com/questions/6176/what-is-a-recursive-calling-vulnerability/6181#6181)
+* [How do I make my DAPP “Serenity-Proof?”](http://ethereum.stackexchange.com/questions/196/how-do-i-make-my-dapp-serenity-proof)
