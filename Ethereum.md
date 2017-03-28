@@ -7,5 +7,5 @@
 
 ## Send Ethers In `geth` Console
 
-> eth.sendTransaction({from: "{from account", to: "{to account}", value: web3.toWei({ethers}, "ether")});
+> eth.sendTransaction({from: "from account", to: "to account", value: web3.toWei(ethers, "ether")});
 
