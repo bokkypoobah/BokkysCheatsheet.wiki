@@ -35,3 +35,13 @@ And `/home/user/.{service}.passwords`
 
     # Tail the logs
     $ sudo journalctl -f -u {service}
+
+### Bash 
+
+* Command line editing using vi mode
+
+    set -o vi
+
+* Command line editing not using vi mode (which is the emacs mode)
+
+    set -o emacs
