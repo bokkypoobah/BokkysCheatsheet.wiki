@@ -40,8 +40,8 @@ And `/home/user/.{service}.passwords`
 
 * Command line editing using vi mode
 
-    set -o vi
+        set -o vi
 
 * Command line editing not using vi mode (which is the emacs mode)
 
-    set -o emacs
+        set -o emacs
