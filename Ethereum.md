@@ -9,3 +9,10 @@
 
 > eth.sendTransaction({from: "from account", to: "to account", value: web3.toWei(ethers, "ether")});
 
+## Eclipse For Editing Solidity And Saving To Github
+
+Install the following plug-ins into Eclipse:
+
+* https://eclipse.github.io/
+
+And set the Preference -> General -> Editors -> File Associations *.sol to the JS Editor
