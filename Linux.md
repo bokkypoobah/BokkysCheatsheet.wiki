@@ -46,9 +46,9 @@ And `/home/user/.{service}.passwords`
 
         set -o emacs
 
-### Install Lets Encrypt For Apache
+### Install Let's Encrypt For Apache
 
-    # Install Lets Encrypt client
+    # Install Let's Encrypt client
     sudo apt-get update
     sudo apt-get install python-letsencrypt-apache
     
@@ -58,9 +58,9 @@ And `/home/user/.{service}.passwords`
     # Auto renew - manually
     sudo letsencrypt renew
     
-    # Auto renew 23:00 15th of every month
+    # Auto renew 22:00 15th of every month
     sudo crontab -e
-    0 23 15 * * /usr/bin/letsencrypt renew >> /var/log/le-renew.log
+    0 22 15 * * /usr/bin/letsencrypt renew >> /var/log/le-renew.log
 
 Test using https://www.ssllabs.com/ssltest/analyze.html?d=example.com&latest
 
