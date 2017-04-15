@@ -55,17 +55,13 @@ And `/home/user/.{service}.passwords`
     # Set up SSL cert 
     sudo letsencrypt --apache -d example1.com -d www.example1.com -d example2.com -d www.example2.com
     
-    # Test
-    https://www.ssllabs.com/ssltest/analyze.html?d=example.com&latest
-    
     # Auto renew - manually
     sudo letsencrypt renew
     
     # Auto renew 23:00 15th of every month
     sudo crontab -e
     0 23 15 * * /usr/bin/letsencrypt renew >> /var/log/le-renew.log
-    
+
+Test using https://www.ssllabs.com/ssltest/analyze.html?d=example.com&latest
+
 Reference https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04
-    
-    
-    
