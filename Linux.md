@@ -45,3 +45,27 @@ And `/home/user/.{service}.passwords`
 * Command line editing not using vi mode (which is the emacs mode)
 
         set -o emacs
+
+### Install Lets Encrypt For Apache
+
+    # Install Lets Encrypt client
+    sudo apt-get update
+    sudo apt-get install python-letsencrypt-apache
+    
+    # Set up SSL cert 
+    sudo letsencrypt --apache -d example1.com -d www.example1.com -d example2.com -d www.example2.com
+    
+    # Test
+    https://www.ssllabs.com/ssltest/analyze.html?d=example.com&latest
+    
+    # Auto renew - manually
+    sudo letsencrypt renew
+    
+    # Auto renew 23:00 15th of every month
+    sudo crontab -e
+    0 23 15 * * /usr/bin/letsencrypt renew >> /var/log/le-renew.log
+    
+Reference https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04
+    
+    
+    
