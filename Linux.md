@@ -36,7 +36,7 @@ And `/home/user/.{service}.passwords`
     # Tail the logs
     $ sudo journalctl -f -u {service}
 
-### Bash 
+## Bash 
 
 * Command line editing using vi mode
 
@@ -46,7 +46,7 @@ And `/home/user/.{service}.passwords`
 
         set -o emacs
 
-### Install Let's Encrypt For Apache
+## Install Let's Encrypt For Apache
 
     # Install Let's Encrypt client
     sudo apt-get update
