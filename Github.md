@@ -16,7 +16,11 @@
     $ git add .gitignore
     $ git commit -am "Adding .gitignore"; 
     $ git push -u origin master
+    
+    # Show files and stats for log
+    $ git log --stat
 
 ## Wiki
 
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
