@@ -25,6 +25,10 @@ The blockchain data for the setup below is are `--fast` or `--warp` synced (curr
   * [Parity Blockchain Data Maintenance For The ETH Chain](#parity-blockchain-data-maintenance-on-the-eth-chain)
   * [Parity Blockchain Data Maintenance For The ETC Chain](#parity-blockchain-data-maintenance-on-the-etc-chain)
 
+<br />
+
+<hr />
+
 ## Requirements
 
 Some minimum requirements. These are just conservatives estimates:
