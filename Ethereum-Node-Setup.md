@@ -1,5 +1,3 @@
-## Ethereum Node Setup
-
 For setting up Ethereum nodes on the ETH and ETC chain using Ubuntu 16x LTS Linux services like Linode or Digital Ocean.
 
 **Table of contents**
