@@ -14,27 +14,66 @@ Some minimum requirements. These are just conservatives estimates:
 * Firewall
   * ufw
 
+<br />
+
+<hr />
+
 ## Setting Up A Go Etherem (Geth) Node - ETH Chain Only
 
 ### Install Geth
 
 From https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubuntu:
 
-    sudo apt-get install software-properties-common
-    sudo add-apt-repository -y ppa:ethereum/ethereum
-    sudo apt-get update
-    sudo apt-get install ethereum
-    
+    $ sudo apt-get install software-properties-common
+    $ sudo add-apt-repository -y ppa:ethereum/ethereum
+    $ sudo apt-get update
+    $ sudo apt-get install ethereum
+
+    $ which geth
+    /usr/bin/geth
+
 #### Geth Maintenance
 
-    sudo apt-get update
-    sudo apt-get upgrade
+    $ sudo apt-get update
+    $ sudo apt-get upgrade
+
+#### Setup Geth Service
+
+Set up the following systemd service:
+
+    $ cat /etc/systemd/system/geth.service
+    [Unit]
+    Description=Geth
     
+    [Service]
+    Type=simple
+    User={your username}
+    Restart=always
+    ExecStart=/usr/bin/geth --rpc 
+    
+    [Install]
+    WantedBy=default.target
+
+#### Using The Geth Service
+
+    # Start service
+    sudo systemctl start geth
+    # Stop service
+    sudo systemctl stop geth
+    # View all geth logs
+    sudo journalctl -u geth
+    # Tail geth log
+    sudo journalctl -f -u geth
+
 #### Geth Blockchain Data Maintenance
 
 * Stop the Geth service
 * Remove the `$HOME/.ethereum/geth/chaindata` directory periodically or run `geth removedb`
 * Start the Geth Service and it will fast sync
+
+<br />
+
+<hr />
 
 ## Setting Up A Parity Node - ETH or ETC Chains
 
@@ -42,8 +81,8 @@ From https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-
 
 From https://github.com/paritytech/parity/releases, download the Linux x86_64 .deb file.
 
-    wget http://d1h4xl4cr1h0mo.cloudfront.net/v1.6.6/x86_64-unknown-linux-gnu/parity_1.6.6_amd64.deb
-    sudo apt install ./parity_1.6.6_amd64.deb
+    $ wget http://d1h4xl4cr1h0mo.cloudfront.net/v1.6.6/x86_64-unknown-linux-gnu/parity_1.6.6_amd64.deb
+    $ sudo apt install ./parity_1.6.6_amd64.deb
 
     $ which parity
     /usr/bin/parity
