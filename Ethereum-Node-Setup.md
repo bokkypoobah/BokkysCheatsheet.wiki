@@ -18,9 +18,8 @@ For setting up Ethereum nodes on the ETH and ETC chain using Ubuntu 16x LTS Linu
   * [Setup Parity Service For The ETC Chain](#setup-parity-service-for-the-etc-chain)
   * [Using The Parity Service On The ETH Chain](#using-the-parity-service-on-the-eth-chain)
   * [Using The Parity Service On The ETC Chain](#using-the-parity-service-on-the-etc-chain)
-  * [Parity Blockchain Data Maintenance For The ETH Chain](#parity-blockchain-data-maintenance-for-the-eth-chain)
-  * [Parity Blockchain Data Maintenance For The ETC Chain]()
-  * []()
+  * [Parity Blockchain Data Maintenance For The ETH Chain](#parity-blockchain-data-maintenance-on-the-eth-chain)
+  * [Parity Blockchain Data Maintenance For The ETC Chain](#parity-blockchain-data-maintenance-on-the-etc-chain)
 
 ## Requirements
 
