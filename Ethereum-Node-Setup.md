@@ -107,11 +107,11 @@ From https://github.com/paritytech/parity/releases, download the Linux x86_64 .d
     $ which parity
     /usr/bin/parity
 
-#### Parity Maintenance
+### Parity Maintenance
 
 * Manually update the parity binaries
 
-#### Setup Parity Service For The ETH Chain
+### Setup Parity Service For The ETH Chain
 
 Set up the following systemd service:
 
@@ -128,7 +128,7 @@ Set up the following systemd service:
     [Install]
     WantedBy=default.target
 
-#### Setup Parity Service For The ETC Chain
+### Setup Parity Service For The ETC Chain
 
 Set up the following systemd service:
 
@@ -145,7 +145,7 @@ Set up the following systemd service:
     [Install]
     WantedBy=default.target
 
-#### Using The Parity Service On The ETH Chain
+### Using The Parity Service On The ETH Chain
 
     # Start service
     sudo systemctl start parity
@@ -156,7 +156,7 @@ Set up the following systemd service:
     # Tail log
     sudo journalctl -f -u parity
 
-#### Using The Parity Service On The ETC Chain
+### Using The Parity Service On The ETC Chain
 
     # Start service
     sudo systemctl start parityclassic
@@ -167,8 +167,14 @@ Set up the following systemd service:
     # Tail log
     sudo journalctl -f -u parityclassic
 
-#### Parity Blockchain Data Maintenance
+### Parity Blockchain Data Maintenance On The ETH Chain
 
 * Stop the Parity service
-* Remove the `$HOME/.local/share/io.parity/ethereum/chains/ethereum` for the ETH chain and `$HOME/.local/share/io.parity/ethereum/chains/classic` for the ETC chain
+* Remove `$HOME/.local/share/io.parity/ethereum/chains/ethereum`
+* Start the Parity service
+
+### Parity Blockchain Data Maintenance On The ETC Chain
+
+* Stop the Parity service
+* Remove `$HOME/.local/share/io.parity/ethereum/chains/classic`
 * Start the Parity service
