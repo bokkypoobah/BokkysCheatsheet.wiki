@@ -1,5 +1,9 @@
 For setting up Ethereum nodes on the ETH and ETC chain using Ubuntu 16x LTS Linux services like Linode or Digital Ocean.
 
+The blockchain data for the setup below is are `--fast` or `--warp` synced (currently < 15Gb), which is not a full archive node (currently about 140Gb). Once `--fast` or `--warp` synced, the blockchain data will grow at the same rate as a full archive node. This blockchain data will have to be removed and re `--fast` or `--warp` synced periodically to keep the disk space requirements lean.
+
+<br />
+
 **Table of contents**
 * [Requirements](#requirements)
   * [Geth Chaindata Disk Requirements](#geth-chaindata-disk-requirements)
