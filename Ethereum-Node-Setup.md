@@ -16,9 +16,10 @@ For setting up Ethereum nodes on the ETH and ETC chain using Ubuntu 16x LTS Linu
   * [Parity Maintenance](#parity-maintenance)
   * [Setup Parity Service For The ETH Chain](#setup-parity-service-for-the-eth-chain)
   * [Setup Parity Service For The ETC Chain](#setup-parity-service-for-the-etc-chain)
-  * []()
-  * []()
-  * []()
+  * [Using The Parity Service On The ETH Chain](#using-the-parity-service-on-the-eth-chain)
+  * [Using The Parity Service On The ETC Chain](#using-the-parity-service-on-the-etc-chain)
+  * [Parity Blockchain Data Maintenance For The ETH Chain](#parity-blockchain-data-maintenance-for-the-eth-chain)
+  * [Parity Blockchain Data Maintenance For The ETC Chain]()
   * []()
 
 ## Requirements
@@ -106,11 +107,11 @@ From https://github.com/paritytech/parity/releases, download the Linux x86_64 .d
     $ which parity
     /usr/bin/parity
 
-### Parity Maintenance
+#### Parity Maintenance
 
 * Manually update the parity binaries
 
-### Setup Parity Service For The ETH Chain
+#### Setup Parity Service For The ETH Chain
 
 Set up the following systemd service:
 
@@ -127,7 +128,7 @@ Set up the following systemd service:
     [Install]
     WantedBy=default.target
 
-### Setup Parity Service For The ETC Chain
+#### Setup Parity Service For The ETC Chain
 
 Set up the following systemd service:
 
@@ -144,7 +145,7 @@ Set up the following systemd service:
     [Install]
     WantedBy=default.target
 
-### Using The Parity Service On The ETH Chain
+#### Using The Parity Service On The ETH Chain
 
     # Start service
     sudo systemctl start parity
@@ -155,7 +156,7 @@ Set up the following systemd service:
     # Tail log
     sudo journalctl -f -u parity
 
-### Using The Parity Service On The ETC Chain
+#### Using The Parity Service On The ETC Chain
 
     # Start service
     sudo systemctl start parityclassic
@@ -166,14 +167,8 @@ Set up the following systemd service:
     # Tail log
     sudo journalctl -f -u parityclassic
 
-### Parity Blockchain Data Maintenance For The ETH Chain
+#### Parity Blockchain Data Maintenance
 
 * Stop the Parity service
-* Remove `$HOME/.local/share/io.parity/ethereum/chains/ethereum`
-* Start the Parity service
-
-### Parity Blockchain Data Maintenance For The ETC Chain
-
-* Stop the Parity service
-* Remove `$HOME/.local/share/io.parity/ethereum/chains/classic`
+* Remove the `$HOME/.local/share/io.parity/ethereum/chains/ethereum` for the ETH chain and `$HOME/.local/share/io.parity/ethereum/chains/classic` for the ETC chain
 * Start the Parity service
