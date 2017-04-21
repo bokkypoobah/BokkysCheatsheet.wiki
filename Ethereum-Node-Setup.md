@@ -4,6 +4,8 @@ For setting up Ethereum nodes on the ETH and ETC chain using Ubuntu 16x LTS Linu
 
 **Table of contents**
 * [Requirements](#requirements)
+  * [Geth Chaindata Disk Requirements](#geth-chaindata-disk-requirements)
+  * [Parity Chaindata Disk Requirements](#parity-chaindata-disk-requirements)
 * [Linux Setup](#linux-setup)
 * [Setting Up A Go Etherem Node For The ETH Chain](#setting-up-a-go-etherem-node-for-the-eth-chain)
   * [Install Geth](#install-geth)
@@ -28,6 +30,21 @@ Some minimum requirements. These are just conservatives estimates:
 * 2 CPU threads
 * 4 GB swap file
 * 40 GB SSD drive
+
+### Geth Chaindata Disk Requirements
+
+Here is the disk usage for a fresh-ish `--fast` ETH chain:
+
+    $ du -hs chaindata/
+    19G    chaindata/
+
+### Parity Chaindata Disk Requirements
+
+Here are the disk usage for fresh-ish ETH and ETC `--warp` chains:
+
+    $ du -hs classic/ ethereum/
+    7.8G    classic/
+    8.8G    ethereum/
 
 ## Linux Setup
 * Set up a non-root user, with sudo rights
