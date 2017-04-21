@@ -30,8 +30,8 @@ Some minimum requirements. These are just conservatives estimates:
 * 40 GB SSD drive
 
 ## Linux Setup
-* Firewall
-  * ufw
+* Set up a non-root user, with sudo rights
+* Remove root login via ssh
 
 <br />
 
