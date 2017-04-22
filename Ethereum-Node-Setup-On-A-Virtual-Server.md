@@ -121,7 +121,7 @@ Set up the following systemd service:
 
 ### Install Parity
 
-From https://github.com/paritytech/parity/releases, download the Linux x86_64 .deb file.
+From https://github.com/paritytech/parity/releases, download the Linux x86_64 .deb file. For example:
 
     $ wget http://d1h4xl4cr1h0mo.cloudfront.net/v1.6.6/x86_64-unknown-linux-gnu/parity_1.6.6_amd64.deb
     $ sudo apt install ./parity_1.6.6_amd64.deb
