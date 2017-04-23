@@ -83,7 +83,7 @@ From https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-
 
 Set up the following systemd service:
 
-    $ cat /etc/systemd/system/geth.service
+    $ vi /etc/systemd/system/geth.service
     [Unit]
     Description=Geth
     
@@ -137,7 +137,7 @@ From https://github.com/paritytech/parity/releases, download the Linux x86_64 .d
 
 Set up the following systemd service:
 
-    $ cat /etc/systemd/system/parity.service
+    $ vi /etc/systemd/system/parity.service
     [Unit]
     Description=Parity
     
